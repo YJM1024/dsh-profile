@@ -49,7 +49,6 @@
         "dsh-achievements",
         "dsh-token-usage-dashboard",
         "@local/dsh-preset-council",
-        "ds-harness-remote",
         "billion-context",
         "dsh-context",
         "dsh-permission-rules",
